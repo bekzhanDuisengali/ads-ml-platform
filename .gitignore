@@ -1,0 +1,9 @@
+data/*
+!data/.gitkeep
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.ruff_cache/
+.pytest_cache/
+.vscode/

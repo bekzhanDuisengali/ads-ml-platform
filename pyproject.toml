@@ -1,0 +1,30 @@
+[project]
+name = "ads-ml"
+version = "0.1.0"
+description = "Price estimation and similar-listings search for used car ads"
+readme = "README.md"
+authors = [
+    { name = "Bekzhan" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "kaggle>=2.2.5",
+    "numpy>=2.4.6",
+    "pandas>=3.1.1",
+    "scikit-learn>=1.9.1",
+    "six>=1.17.0",
+]
+
+[project.scripts]
+ads-ml = "ads_ml:main"
+
+[build-system]
+requires = ["uv_build>=0.12.18,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.5",
+]
